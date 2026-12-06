@@ -11,3 +11,9 @@ Audit baseline: Core commit 2f72f2c31e823a6785bb52fceeadfd6ff43e2cc3, tree d0c28
 7. Activate independent CI and require its actual reported check context on protected main once verified. Native artifact gates must record checksums and independent review separately; the initial custody CI is not a native release gate.
 
 The extraction remains blocked until these gates have actual exact-head evidence. No upstream PR is modified, merged or superseded by this repository.
+
+## Follow-up qualification results (2026-12-06)
+
+Locked Core dependency resolution succeeded after an initial offline cache miss (rusqlite). The graph contained no Cranelift, Wasmtime or libloading entries. The existing feature gate rejected current Core's default = ["full"], although full transitively enables native-codegen. [Core draft #2927](https://github.com/nulang-org/nulang/pull/2927) corrects that gate without changing compiler/runtime code; ten focused tests and actual Cargo metadata pass. This is not the complete runtime gate: pinned Rust 1.95.0, library tests, native SDK artifacts and independent review remain pending. Later Core stabilization and security candidates #2920–#2923, #2925/#2926 and feature-profile branches #596/#1495 are recorded as additional custody inputs, not integrated dependencies.
+
+The current Mobile draft has no native SDK implementation; the release denial is intentional. Build hosts lack an available macOS Xcode host and Android SDK/NDK/Gradle. No claim of Apple or Android artifact conformance is made.

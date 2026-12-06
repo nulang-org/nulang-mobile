@@ -223,6 +223,19 @@
       "draft": false
     },
     {
+      "number": 596,
+      "url": "https://github.com/nulang-org/nulang/pull/596",
+      "head": "ff136f9fa14a149f3ab4e29359980ebeebb813d6",
+      "tree": "937e4e38eafe0fecad8c5b56a0a62f7488ffa2b1",
+      "parents": [
+        "0903ee4c0261501bbb1b551afddac2b4efad951e"
+      ],
+      "base": "4be8b7d72443dbe476defdc2a09a65020718d527",
+      "base_ref": "main",
+      "state": "open",
+      "draft": true
+    },
+    {
       "number": 1485,
       "url": "https://github.com/nulang-org/nulang/pull/1485",
       "head": "a8cc0ddac28a684dcdfe2cf1d6819748a0dd2e0f",
@@ -288,6 +301,20 @@
       "base_ref": "main",
       "state": "open",
       "draft": true
+    },
+    {
+      "number": 1495,
+      "url": "https://github.com/nulang-org/nulang/pull/1495",
+      "head": "f93de1aab7693e7d287934cc2179f4e1dbf52300",
+      "tree": "88495cf4a396cef590918d80304c4595933cfa3e",
+      "parents": [
+        "8a67f0f10371c0894223bf0a4bc5736cc64670eb",
+        "448cfa8c2a84588fc1c7c7d94bbb0577ad72e3d0"
+      ],
+      "base": "448cfa8c2a84588fc1c7c7d94bbb0577ad72e3d0",
+      "base_ref": "main",
+      "state": "open",
+      "draft": false
     },
     {
       "number": 1496,
@@ -484,6 +511,98 @@
         "448cfa8c2a84588fc1c7c7d94bbb0577ad72e3d0"
       ],
       "base": "448cfa8c2a84588fc1c7c7d94bbb0577ad72e3d0",
+      "base_ref": "main",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 2920,
+      "url": "https://github.com/nulang-org/nulang/pull/2920",
+      "head": "8e25bc0e2d320a8110f60128121ce99caea56bfe",
+      "tree": "2561502739ace76acf602fe6554def1ada4fb028",
+      "parents": [
+        "172d23312009dfd9d236636071a1f62a78dc3d9d"
+      ],
+      "base": "172d23312009dfd9d236636071a1f62a78dc3d9d",
+      "base_ref": "test/compiler-lsp-conformance-20261206",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 2921,
+      "url": "https://github.com/nulang-org/nulang/pull/2921",
+      "head": "95082338c1d01d9d8685f46480216172c018f4f5",
+      "tree": "bd23f14dbe27c7f8e83944a653cb9b247a39c324",
+      "parents": [
+        "8e25bc0e2d320a8110f60128121ce99caea56bfe",
+        "d427142d8efa24dc1dbddc301a1a2b39f51e04ae"
+      ],
+      "base": "8e25bc0e2d320a8110f60128121ce99caea56bfe",
+      "base_ref": "fix/december-audit-refresh-20261206",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 2922,
+      "url": "https://github.com/nulang-org/nulang/pull/2922",
+      "head": "92a442027a1297a7db27d6dde13a30017038d823",
+      "tree": "0d675a7e28d3c6801f3b5602035f348592cdd204",
+      "parents": [
+        "86cd9056da77d887aabe98723204abf01d53c7d6"
+      ],
+      "base": "95082338c1d01d9d8685f46480216172c018f4f5",
+      "base_ref": "test/nudb-security-convergence-20261206",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 2923,
+      "url": "https://github.com/nulang-org/nulang/pull/2923",
+      "head": "94aab0d8872bd8732010b1e951be6d8a5ed2fa4c",
+      "tree": "f76b66d0857f62901a85ed0d2224b4e6b7f8dbe2",
+      "parents": [
+        "92a442027a1297a7db27d6dde13a30017038d823"
+      ],
+      "base": "92a442027a1297a7db27d6dde13a30017038d823",
+      "base_ref": "test/workflow-identity-contracts-20261206",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 2925,
+      "url": "https://github.com/nulang-org/nulang/pull/2925",
+      "head": "f54a1e00ca64e6832bc561a5bce6b7ee9abe2324",
+      "tree": "74971eebde5c81d8ea9abc432b1a364148f3ef0e",
+      "parents": [
+        "94aab0d8872bd8732010b1e951be6d8a5ed2fa4c"
+      ],
+      "base": "94aab0d8872bd8732010b1e951be6d8a5ed2fa4c",
+      "base_ref": "fix/nightly-parity-20261206",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 2926,
+      "url": "https://github.com/nulang-org/nulang/pull/2926",
+      "head": "ff66a7a0d1ef9562cc97ea740f7c19ffaef8b9fe",
+      "tree": "a6d0452dd78b71ab098d78890a6f7f8748fdad06",
+      "parents": [
+        "f54a1e00ca64e6832bc561a5bce6b7ee9abe2324"
+      ],
+      "base": "f54a1e00ca64e6832bc561a5bce6b7ee9abe2324",
+      "base_ref": "test/stack-network-contracts-20261206",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "number": 2927,
+      "url": "https://github.com/nulang-org/nulang/pull/2927",
+      "head": "b417dda0c0d3c54e2c3ddb219de31323fa05dcaa",
+      "tree": "a7b423b8cd376d257e5484ae291509e376a9cbe1",
+      "parents": [
+        "2f72f2c31e823a6785bb52fceeadfd6ff43e2cc3"
+      ],
+      "base": "2f72f2c31e823a6785bb52fceeadfd6ff43e2cc3",
       "base_ref": "main",
       "state": "open",
       "draft": true
